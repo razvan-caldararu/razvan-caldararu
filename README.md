@@ -14,9 +14,9 @@ My BA work involves requirements gathering, process modelling, and API documenta
 
 | Project | What It Shows | Tools |
 |---|---|---|
-| [E-Commerce Revenue Analysis](./sql-ecommerce-analysis) | SQL analysis — cohort retention, revenue trends, customer segmentation | SQL, PostgreSQL |
-| [Fintech Payments Dashboard](./powerbi-payments-dashboard) | End-to-end BI: star schema, DAX measures, reconciliation monitoring | Power BI, DAX, Python |
-| [Loan Default Risk — EDA](./python-loan-default-eda) | Data cleaning, exploratory analysis, insight generation on real-world data | Python, Pandas, Seaborn |
+| [E-Commerce Revenue Analysis](https://github.com/razvan-caldararu/sql-ecommerce-analysis) | SQL analysis — cohort retention, revenue trends, customer segmentation | SQL, PostgreSQL |
+| [Fintech Payments Dashboard](https://github.com/razvan-caldararu/powerbi-payments-dashboard) | End-to-end BI: star schema, DAX measures, reconciliation monitoring | Power BI, DAX, Python |
+| [Loan Default Risk — EDA](https://github.com/razvan-caldararu/python-loan-default-eda) | Data cleaning, exploratory analysis, insight generation on real-world data | Python, Pandas, Seaborn |
 
 ## 📍 Background
 
